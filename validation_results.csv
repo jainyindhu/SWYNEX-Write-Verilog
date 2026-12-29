@@ -1,0 +1,17 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T02,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T03,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T04,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T05,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T06,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T07,Normal input,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T08,Valid enabled inputs,1,1,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T09,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T10,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T11,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T12,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T13,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T14,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T15,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required
+T16,Reset active,0,0,PREDICTED_NOT_VERIFIED,Predicted from Boolean expression; simulator run required

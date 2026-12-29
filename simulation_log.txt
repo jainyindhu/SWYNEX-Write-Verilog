@@ -1,0 +1,3 @@
+SIMULATION LOG PLACEHOLDER
+No simulator was executed while preparing this package.
+Run the commands in README.md and paste the actual terminal output here.
